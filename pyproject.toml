@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshviz"
+version = "0.0.1"
+description = "Exodus mesh data visualization"
+readme = "README.md"
+license = { text = "LICENSE.txt" }
+authors = [
+    { name = "Elliott Walker", email = "walker.elliott.j@gmail.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.urls]
+Source = "https://github.com/Intergalactyc/meshviz"
+Homepage = "https://github.com/Intergalactyc/meshviz"
+
+[tool.setuptools.packages.find]
+include = ["meshviz", "meshviz.*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
